@@ -80,7 +80,7 @@ Entrant voice: Indonesian mom (Jakarta-ish), recurring moments at meals, leaving
 
 Chosen line: `Nak, rice cooker tombol putih itu nasi buat besok pagi, ambil yang tombol merah, jangan dibuka yang putih lho.`
 
-Verified: chars 88, bytes 88, ASCII, halal.
+Verified: chars 110, bytes 110, ASCII, halal.
 
 ## Top 5 runners-up (pairwise vs chosen)
 

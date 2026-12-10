@@ -178,3 +178,87 @@ Verified: chars 97, bytes 97, ASCII, halal.
 | 4 | You're not starving, you ate twenty minutes ago, the kitchen is closed till dinner, and yes, crackers count. | loses C4 |
 | 5 | The Tupperware with the green lid is tomorrow's lunch, don't snack from it tonight and leave me one olive. | loses C5 (no "again") |
 | 6 | Call me when you get there, and I mean inside the door, not while you're still in the driveway on your phone. | loses C3 phone vs fridge ritual |
+
+---
+
+## Blind round 1 revision (1417/2494)
+
+Round 1 line ranked mid-field. Hypothesis (inferred): prior English line scores low on C2 (writerly "raid"/olive joke). Pivot back toward spoken Indonesian daily rituals with one familiar object, plus plain-spoken English alternates.
+
+**Current (SUB):** `Honey, the green lid tub is tomorrow's lunch, don't raid it tonight and leave me one olive again.` (97 b)
+
+**Retired reference:** `Nak, rice cooker tombol putih itu nasi buat besok pagi, ambil yang tombol merah, jangan dibuka yang putih lho.` (110 b)
+
+### New candidates (28)
+
+| # | Line | ch | Moment |
+|---|------|-----|--------|
+| B01 | Nak, jangan korek nasi magic com sampai bersih, sisain buat besok pagi, kamu kan bangun siang lho. | 98 | dinner/save rice |
+| B02 | Dek, sendok plastik gagang pink itu cuma buat adek, jangan dipake buat garuk sisa sambel di panci. | 98 | meals |
+| B03 | Mas, jangan buka kulkas terus, magnet Doraemon di pintu jatuh lagi, tutup rapat ya. | 80 | kitchen |
+| B04 | Ya ampun, handuk coklat di kamar mandi jangan dilempar ke kasur, gantung yang di pintu aja. | 88 | bathroom |
+| B05 | Nak, charger putih di meja TV itu punya bapak, jangan kamu pinjam terus malem malem. | 81 | devices |
+| B06 | Sandal jepit taruh di rak nomor dua, bukan di tangga, bapak tersandung lagi kemarin malam. | 85 | leaving house |
+| B07 | Halo dek, ibu cuma nanya ya, kamu udah sampe kos atau masih di angkot jalur 1B? | 76 | phone |
+| B08 | Uang parkir lima ribu di dompet merah laci dapur, jangan ambil dompet hitam, itu tabungan adek. | 90 | money |
+| B09 | Matikan AC kamar kalau keluar, remote yang ada stikernya ABG jangan dibawa ke ruang tamu lagi. | 89 | study/chores |
+| B10 | Jangan minum es langsung abis makan, perutmu yang repot, tunggu setengah jam dulu ya. | 81 | meals |
+| B11 | Nak, piring kotor jangan ditaruh di kamar, langsung ke wastafel dapur, nanti semut lagi. | 83 | chores |
+| B12 | Tolong angkat jemuran tali belakang yang deket tiang, yang depan biarin dulu, hujan nanti. | 87 | laundry (near stock, weak C4) |
+| B13 | Who opened my Tupperware with the frog sticker and left one bite of rice, that was your lunch. | 88 | lunch EN |
+| B14 | Stop putting the milk back with one finger left, drink it or dump it, I am not your taste tester. | 92 | fridge EN |
+| B15 | If you take the Honda, fill the tank, do not bring it home empty and act surprised again. | 85 | car EN |
+| B16 | Use the pink Disney cup for your sister, not the big glass, she spills it every single time. | 87 | meals EN |
+| B17 | Quit slamming the screen door, the bell on the cat collar is not a doorbell for the neighbors. | 90 | leaving EN |
+| B18 | Put your wet towel on the bar, not wadded on your bed, I smell mildew before I even open the door. | 94 | bathroom EN |
+| B19 | Nak, jangan korek nasi magic com sampai habis, sisain buat besok pagi, kamu bangun siang terus lho. | 100 | dinner |
+| B20 | Dek, nasi di penanak jangan kamu habisin semua, ibu sisain buat sarapan, kamu kan bangun siang. | 90 | dinner |
+| B21 | Bapak belum pulang, jangan sentuh lauk ikan di wadah kaca, itu buat beliau, ambil ayam aja. | 89 | dinner |
+| B22 | Jangan main game pas adzan Maghrib, speaker kecil di atas lemari suaranya kegedean lagi. | 84 | study/prayer moment |
+| B23 | Pulang sekolah whatsapp ibu dulu, jangan ibu nebak nebak di grup keluarga terus. | 78 | phone |
+| B24 | Lampu kamar yang deket jendela matikan, yang deket pintu aja, listrik naik tiap bulan. | 82 | bedtime |
+| B25 | Nak, minumnya yang botol besar di atas kulkas, jangan yang kecil di pintu, itu buat tamu. | 86 | drinks |
+| B26 | Sudah makan belum? — stock, dropped | - | - |
+| B27 | Pakai jaket nanti masuk angin — stock, dropped | - | - |
+| B28 | Text me when you get there — stock, dropped | - | - |
+
+### Pairwise: best 8 bracket
+
+Compare order C1..C5; strict C2 (ten-thousand-times speech).
+
+| A | B | First diff | Winner |
+|---|---|------------|--------|
+| B01 | SUB | C2 | B01: spoken ritual vs crafted olive joke |
+| B01 | retired rice | C2/C3 | B01: one magic com, no two-button puzzle |
+| B01 | B19 | C5/bytes | B01: "kan" + shorter; drops filler "terus" |
+| B01 | B02 | C3 | B01: nightly rice beats spoon |
+| B01 | B21 | C4 | B01: late sleeper habit more universal kid |
+| B01 | B03 | C3/C5 | B01: magic com meal core |
+| B01 | B13 | C2 | B01: Indonesian mom rhythm vs cute EN twist |
+| B01 | B16 | C2/C4 | B01 |
+
+**Winner entering hill-climb:** B01
+
+### Top 5 new vs current line (SUB)
+
+| Rank | Line | vs SUB | First diff |
+|------|------|--------|------------|
+| 1 | B01 magic com / bangun siang lho | wins | C2 authenticity |
+| 2 | B21 fish lauk for bapak | wins SUB C2 | loses to B01 C4 |
+| 3 | B02 pink spoon / sambel panci | wins SUB C2 | loses to B01 C3 daily rice |
+| 4 | B03 Doraemon magnet fridge | wins SUB C2 | loses to B01 C3 |
+| 5 | B16 pink Disney cup spills | wins SUB C2 | loses to B01 C2 margin |
+
+### Hill-climb log (round 1 revision)
+
+| id | hypothesis | change | verdict vs best | keep? |
+|----|------------|--------|-----------------|-------|
+| HC13 | base B01 | — | baseline | keep |
+| HC14 | "sampai habis" not "sampai bersih" | verb nuance | loses C2 (less mom speech) | revert |
+| HC15 | drop "kan" | cut particle | loses C2 rhythm | revert |
+| HC16 | add "ya" before lho | softener | loses bite/humour C5 | revert |
+| HC17 | "magic com" to "penanak" | synonym | loses C2 (kids say magic com) | revert |
+
+**Final (revision):** `Nak, jangan korek nasi magic com sampai bersih, sisain buat besok pagi, kamu kan bangun siang lho.`
+
+Verified: chars 98, bytes 98, ASCII, halal.

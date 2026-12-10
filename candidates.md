@@ -104,4 +104,77 @@ Verified: chars 110, bytes 110, ASCII, halal.
 | HC6 | Swap to "jangan sentuh tombol putih" | verb change | loses on authenticity | revert |
 | HC7 | Add "di meja dapur" | place detail | tie C4, loses bytes | revert |
 
-Final after HC4: line in main.ts.
+Final after HC4: line in main.ts (retired after reviewer round 2).
+
+---
+
+## Round 2 (reviewer feedback): English, instant scene, humour sting
+
+**Problem with prior entry:** two rice cookers / button colors need explanation; C2 drops for non-Indonesian readers.
+
+### New drafts (18)
+
+| # | Line |
+|---|------|
+| R1 | Honey, peel your orange over the trash, not the counter, I can still see last Tuesday's pulp drying there. |
+| R2 | If you leave one sip of milk in the jug, finish it or dump it, don't put it back and look innocent at me. |
+| R3 | The Tupperware with the green lid is tomorrow's lunch, don't snack from it tonight and leave me one olive. |
+| R4 | Take your shoes off at the door, I just vacuumed, and socks on the couch still count as shoes here. |
+| R5 | You're not starving, you ate twenty minutes ago, the kitchen is closed till dinner, and yes, crackers count. |
+| R6 | Use the scissors with the blue handle for tape, the good ones are in the kitchen and I will notice nicks. |
+| R7 | Call me when you get there, and I mean inside the door, not while you're still in the driveway on your phone. |
+| R8 | Hang your wet towel on the bar, not in a ball on your bed, unless you want that smell to be your problem. |
+| R9 | Put the butter back in the fridge, I need it firm for baking, not soft where you left it for your toast. |
+| R10 | One napkin is enough, you don't need the whole Costco stack to eat a sandwich at the kitchen table. |
+| R11 | Leave the last brownie if you didn't bake them, that's not a request, that's how this house has always worked. |
+| R12 | Don't open a new cereal box till the old one's gone, I don't need two half bags tumbling out every morning. |
+| R13 | The good towels are for guests, use the thin ones in the hall closet, the ones with the frayed edge. |
+| R14 | Sweetheart, your lunch money isn't in your pocket, it's on the fridge under the pizza magnet, like always. |
+| R15 | Turn the porch light off when you come in, we are not lighting up the whole street for the moths again. |
+| R16 | Stop reheating fish in the microwave, the whole house smells like that for hours, open the windows after. |
+| R17 | Honey, the green lid tub is tomorrow's lunch, don't raid it tonight and leave me one olive again. |
+| R18 | Did you eat? — stock framing, dropped |
+| R19 | Wear a jacket — stock, dropped |
+
+### Best 5 vs retired line (rice cooker)
+
+| Candidate | vs retired | First diff | Verdict |
+|-----------|------------|------------|---------|
+| R3 | retired | C2 | R3 wins: green lid Tupperware reads instantly |
+| R17 | retired | C2/C5 | R17 wins: "raid" + "again" sting |
+| R2 | retired | C2 | R2 wins |
+| R1 | retired | C2/C5 | R1 wins: Tuesday pulp twist |
+| R5 | retired | C2/C5 | R5 wins: crackers count |
+
+| Among best 5 | Pairwise | Winner |
+|--------------|----------|--------|
+| R17 vs R3 | C5 | R17: "again" names the repeated crime |
+| R17 vs R1 | C3 | R17: lunch prep beats orange peel |
+| R17 vs R2 | C4 | R17: green lid beats generic milk |
+| R17 vs R5 | C4 | R17: one object ritual |
+
+**Round 2 winner (pre hill-climb):** R3 text, refined toward R17.
+
+### Hill-climb log round 2
+
+| id | hypothesis | change | verdict vs best | keep? |
+|----|------------|--------|-----------------|-------|
+| HC8 | "green lid tub" not "Tupperware with the green lid" | shorter, same image | wins C2, fewer bytes | keep |
+| HC9 | "raid" not "snack from" | sharper verb | wins C5 | keep |
+| HC10 | add "again" at end | repeat sting | wins C5 | keep |
+| HC11 | drop "Honey" | opener | loses C2 warmth | revert |
+| HC12 | "one sad olive" | adjective | tie C5, extra bytes | revert |
+
+**Final line (round 2):** `Honey, the green lid tub is tomorrow's lunch, don't raid it tonight and leave me one olive again.`
+
+Verified: chars 97, bytes 97, ASCII, halal.
+
+### Top 5 runners-up vs round 2 chosen
+
+| Rank | Line | vs chosen |
+|------|------|-----------|
+| 2 | Honey, peel your orange over the trash, not the counter, I can still see last Tuesday's pulp drying there. | loses C3 (meal prep) |
+| 3 | If you leave one sip of milk in the jug, finish it or dump it, don't put it back and look innocent at me. | loses C4 |
+| 4 | You're not starving, you ate twenty minutes ago, the kitchen is closed till dinner, and yes, crackers count. | loses C4 |
+| 5 | The Tupperware with the green lid is tomorrow's lunch, don't snack from it tonight and leave me one olive. | loses C5 (no "again") |
+| 6 | Call me when you get there, and I mean inside the door, not while you're still in the driveway on your phone. | loses C3 phone vs fridge ritual |
